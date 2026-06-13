@@ -1,4 +1,4 @@
-# ¡Hola! Soy [Tu Nombre] 👋
+# ¡Hola! Soy Carlos Álamo 👋
 
 Estudiante de último curso de Ingeniería Informática enfocado en el desarrollo de software. Busco mi primera oportunidad profesional a través de prácticas donde pueda aportar valor, esforzarme al máximo y aprender de un equipo experimentado.
 
